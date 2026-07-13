@@ -19,6 +19,7 @@
     <modules>
         <module>dummy-service-a</module>
         <module>dummy-service-b</module>
+        <module>gateway-core</module>
     </modules>
 
     <properties>
