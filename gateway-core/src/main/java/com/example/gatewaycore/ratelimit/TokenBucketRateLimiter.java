@@ -22,7 +22,7 @@ public class TokenBucketRateLimiter {
 
     }
 
-    public boolean tryConsume() {
+    public synchronized boolean tryConsume() {
         refillTokens();
         if (tokens >= 1) {
             tokens -= 1;
